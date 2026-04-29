@@ -1,0 +1,66 @@
+# ============================================================
+# .gitignore
+# ============================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+
+# Trained models (large binary files — tracked by DVC instead)
+backend/models/*.joblib
+# Keep the directory
+!backend/models/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# MLflow runs (tracked separately)
+mlops/mlruns/
+
+# DVC
+.dvc/cache/
+.dvc/tmp/
+
+# Node.js / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
